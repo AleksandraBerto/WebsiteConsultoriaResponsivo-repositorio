@@ -8,7 +8,7 @@ O projeto foi um excelente exercício para combinar técnicas avançadas de esti
 * **Media Queries**: Para adaptar o layout e os elementos para telas menores, garantindo a usabilidade em dispositivos móveis.
 
 ## 🚀 Acesse o Site
-
+https://aleksandraberto.github.io/WebsiteConsultoriaResponsivo-repositorio/
 
 
 ## 📂 Estrutura do projeto
